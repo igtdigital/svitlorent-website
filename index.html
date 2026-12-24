@@ -57,7 +57,7 @@
                 <span class="text-yellow-400 flicker-text" style="animation-delay: 0.5s;">воно потрібне</span>
             </h1>
             
-            <ul class="rental-points"><li>Оренда зарядних станцій у Києві</li><li>Мінімальний строк — 2 доби</li><li><strong>Усі актуальні тарифи зі знижкою 40%</strong></li></ul>
+            <ul class="rental-points"><li>Оренда зарядних станцій у Києві</li><li>Мінімальний строк — 5 діб</li><li><strong>Усі актуальні тарифи зі знижкою 40%</strong></li></ul>
         
             <div class="flex flex-col gap-4 justify-center sm:flex-row">
                 <a href="tel:+380759001675" class="bg-white text-slate-900 px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-100 transition flex items-center justify-center gap-2">
@@ -190,7 +190,7 @@
                 <div class="text-center mb-10">
                     <h2 class="text-3xl font-bold text-slate-800">Тарифи та Умови</h2>
                     <div class="inline-block mt-4 bg-yellow-100 text-yellow-800 text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider shadow-sm">
-                        <i class="fas fa-calendar-alt mr-2"></i> Оренда від 2 діб
+                        <i class="fas fa-calendar-alt mr-2"></i> Оренда від 5 діб
                     </div>
                     <p class="text-slate-500 mt-2">Оберіть ємність станції, щоб побачити актуальні ціни</p>
                     <p class="text-slate-500 text-sm mt-1">Застави в картках тарифів діють для замовлень у Києві та Київській області.</p>
@@ -221,11 +221,7 @@
                                 <!-- NOTE: Prices raised to match 2kW to make this option less attractive -->
                                 <ul class="space-y-4 text-sm md:text-base opacity-75">
                                     <li class="flex justify-between border-b border-slate-100 pb-2">
-                                        <span class="text-slate-500 font-medium">2-3 доби</span>
-                                        <span class="rate font-bold text-slate-900">2 250 грн/доба</span>
-                                    </li>
-                                    <li class="flex justify-between border-b border-slate-100 pb-2">
-                                        <span class="text-slate-500 font-medium">4-7 діб</span>
+                                        <span class="text-slate-500 font-medium">5–7 діб</span>
                                         <span class="rate font-bold text-slate-900">1 980 грн/доба</span>
                                     </li>
                                     <li class="flex justify-between border-b border-slate-100 pb-2">
@@ -256,11 +252,7 @@
                                 <h3 class="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-2"><i class="fas fa-battery-full text-yellow-500"></i> Oukitel P2001 Plus або аналог</h3>
                                 <ul class="space-y-4 text-sm md:text-base">
                                     <li class="flex justify-between border-b border-slate-100 pb-2">
-                                        <span class="text-slate-500 font-medium">2-3 доби</span>
-                                        <span class="rate font-bold text-slate-900">2 500 грн/доба</span>
-                                    </li>
-                                    <li class="flex justify-between border-b border-slate-100 pb-2">
-                                        <span class="text-slate-500 font-medium">4-7 діб</span>
+                                        <span class="text-slate-500 font-medium">5–7 діб</span>
                                         <span class="rate font-bold text-slate-900">2 200 грн/доба</span>
                                     </li>
                                     <li class="flex justify-between border-b border-slate-100 pb-2">
@@ -289,11 +281,7 @@
                                 <h3 class="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-2"><i class="fas fa-charging-station text-blue-600"></i> FOSSiBOT / Bluetti</h3>
                                 <ul class="space-y-4 text-sm md:text-base">
                                     <li class="flex justify-between border-b border-slate-100 pb-2">
-                                        <span class="text-slate-500 font-medium">2-3 доби</span>
-                                        <span class="rate font-bold text-slate-900">3 250 грн/доба</span>
-                                    </li>
-                                    <li class="flex justify-between border-b border-slate-100 pb-2">
-                                        <span class="text-slate-500 font-medium">4-7 діб</span>
+                                        <span class="text-slate-500 font-medium">5–7 діб</span>
                                         <span class="rate font-bold text-slate-900">2 860 грн/доба</span>
                                     </li>
                                     <li class="flex justify-between border-b border-slate-100 pb-2">
@@ -446,7 +434,7 @@
                 <p class="text-slate-500 mt-2">Залиште контакти, ми зв'яжемося для уточнення деталей.</p>
             </div>
             
-            <form data-min-days="2" name="booking" netlify method="POST" data-netlify="true" action="/success.html" class="bg-slate-50 p-8 rounded-3xl shadow-lg border border-slate-100">
+            <form data-min-days="5" name="booking" netlify method="POST" data-netlify="true" action="/success.html" class="bg-slate-50 p-8 rounded-3xl shadow-lg border border-slate-100">
                 <input type="hidden" name="form-name" value="booking"><input type="hidden" name="city" value="Київ">
                 
                 <div class="mb-5">
@@ -465,7 +453,7 @@
                     </div>
                 </div>
                 
-                <p class="text-sm text-slate-600 mb-4">Мінімальний строк оренди — 2 доби.</p>
+                <p class="text-sm text-slate-600 mb-4">Мінімальний строк оренди — 5 діб.</p>
                 <button type="submit" class="w-full bg-slate-900 text-white font-bold py-4 rounded-xl hover:bg-slate-800 transition shadow-lg shadow-slate-900/20 flex justify-center items-center gap-2">
                     Надіслати заявку <i class="fas fa-paper-plane text-yellow-400"></i>
                 </button>
