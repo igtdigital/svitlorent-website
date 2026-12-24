@@ -1,0 +1,17 @@
+/* Editorial lists: override Tailwind's reset without affecting navigation or rental cards.
+   Keep native outside markers, with room for two-digit numbers and wrapped lines. */
+main#top ol,
+main#top ul,
+main article ol,
+main article ul {
+  padding-inline-start: 2em;
+  padding-inline-end: 0;
+  list-style-position: outside;
+  max-inline-size: 100%;
+  box-sizing: border-box;
+}
+
+main#top li,
+main article li {
+  overflow-wrap: anywhere;
+}
